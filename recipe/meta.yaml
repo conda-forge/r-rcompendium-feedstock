@@ -3,7 +3,7 @@
 
 package:
   name: r-rcompendium
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f46dd3409511eb7fe1b2e9408fb327ea90d04a6b3ebb7b17ac9053143dfc4224
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
